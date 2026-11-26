@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --color-cobalt-950: #001542;
+  --color-cobalt-900: #002060;
+  --color-cobalt-800: #002B84;
+  --color-cobalt-700: #0038A8;
+  --color-cobalt-600: #0A4AC7;
+  --color-cobalt-400: #4B8BFF;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+}
+
+/* Brushed chrome metallic text matching the "MARTINS" wordmark */
+.chrome-text {
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #e2e8f0 38%,
+    #94a3b8 54%,
+    #f1f5f9 78%,
+    #cbd5e1 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 2px 0 rgba(0, 12, 42, 0.7));
+}
+
+/* Black outlined italic style matching the "XP GAMES" sub-wordmark */
+.xp-outline-text {
+  color: #060912;
+  -webkit-text-stroke: 1.5px #ffffff;
+  paint-order: stroke fill;
+  text-shadow: 0 3px 10px rgba(0, 10, 35, 0.55);
+}
+
+/* Subtle faceted low-poly background echo from store studio wall */
+.poly-surface {
+  background-image:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%),
+    linear-gradient(225deg, rgba(255, 255, 255, 0.03) 25%, transparent 25%),
+    linear-gradient(45deg, rgba(0, 15, 50, 0.14) 25%, transparent 25%),
+    linear-gradient(315deg, rgba(0, 15, 50, 0.14) 25%, transparent 25%);
+  background-size: 64px 64px;
+  background-position: 0 0, 32px 0, 32px -32px, 0 32px;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
